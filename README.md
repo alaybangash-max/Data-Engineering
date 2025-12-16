@@ -1,4 +1,4 @@
-# Data Engineering Take-Home Assessment
+# Data Engineering Assessment
 
 This repository contains my solutions to the core and optional questions from the data engineering take-home exercise. Each question is implemented in a separate file to keep the work easy to follow, review, and reason about.
 
